@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 3,
+  "id": "78569355-9f7c-4046-8ec5-dd579f119afb",
+  "title": "Untitled",
+  "notes": "",
+  "revolved": false,
+  "widgetsPerRow": 4,
+  "rows": 3,
+  "instruments": [],
+  "widgets": [],
+  "tabs": [
+    {
+      "id": "tab_6pbbv1jz",
+      "name": "Tab 1",
+      "widgets": [],
+      "widgetsPerRow": 4,
+      "rows": 3,
+      "revolved": false,
+      "widgetFiles": []
+    }
+  ],
+  "activeTabId": "tab_6pbbv1jz",
+  "links": [],
+  "views": [],
+  "updatedAt": "2026-12-19T16:08:14.653Z",
+  "widgetFiles": [],
+  "library": {
+    "id": "7d51dddf-36ea-4b52-96fb-96938c5c8fe8",
+    "name": "Untitled",
+    "handle": "untitled",
+    "description": "It's a debug board.",
+    "iconId": "ghost-sleepy-cobalt",
+    "createdAt": "2026-12-19T16:08:14.699Z",
+    "updatedAt": "2026-12-19T16:08:14.699Z"
+  }
+}
