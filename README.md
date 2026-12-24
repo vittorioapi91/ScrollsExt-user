@@ -1,3 +1,3 @@
-# ScrollsExt-vittorioapi91
+# ScrollsExt-user
 
 Scrolls Workspace board repository.
